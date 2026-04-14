@@ -1,0 +1,3 @@
+from .mock_data import MOCK_ORDERS, MOCK_PRODUCTS, FAQ_DATABASE
+
+__all__ = ["MOCK_ORDERS", "MOCK_PRODUCTS", "FAQ_DATABASE"]
